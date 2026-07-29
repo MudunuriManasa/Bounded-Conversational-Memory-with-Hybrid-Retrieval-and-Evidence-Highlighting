@@ -19,13 +19,12 @@ retrieved context is an independent and substantial driver of answer accuracy.
 ```
 .
 ├── README.md                     This file
-├── code/
-    ├── cpp_locomo_v19.py         Main CPP pipeline + experiments on LoCoMo
-    ├── cpp_longmemeval_v9.py     CPP pipeline + experiments on LongMemEval (final)
-    ├── cpp_longmemeval_v6.py     Earlier LongMemEval run (kept for provenance)
-    ├── requirements.txt          Python dependencies
-    ├── setup.sh                  Server/environment setup (scratch storage, venv)
-    └── run_locomo.sh             Launcher for the LoCoMo experiment
+├── cpp_locomo_v19.py         Main CPP pipeline + experiments on LoCoMo
+├── cpp_longmemeval_v9.py     CPP pipeline + experiments on LongMemEval (final)
+├── cpp_longmemeval_v6.py     Earlier LongMemEval run (kept for provenance)
+├── requirements.txt          Python dependencies
+├── setup.sh                  Server/environment setup (scratch storage, venv)
+└── run_locomo.sh             Launcher for the LoCoMo experiment
 
 ```
 
